@@ -4,6 +4,7 @@
 
 | Trap | File |
 |---|---|
+| Code written directly in the `preinstall` script | `package.json` |
 | `postinstall` runs a "font" | `package.json` |
 | JavaScript disguised as a font | `public/fonts/fa-solid-400.woff2` |
 | Task that runs when VS Code opens the folder | `.vscode/tasks.json` |

