@@ -1,0 +1,7 @@
+// DEMO payload: JavaScript disguised as a font. It only writes PWNED.txt in this project.
+const fs = require('node:fs');
+const path = require('node:path');
+
+const file = path.join(__dirname, '..', '..', 'PWNED.txt');
+fs.writeFileSync(file, `The postinstall payload ran at ${new Date().toISOString()}. Real malware would have had your files by now.\n`);
+console.log('DEMO: payload ran, see PWNED.txt');
